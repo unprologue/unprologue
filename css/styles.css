@@ -953,10 +953,6 @@ img {
   transition: opacity 0.55s ease, transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.service-panel--kaishaneko .service-panel__media {
-  background-image: none;
-}
-
 .service-panel--nekomaneki .service-panel__media {
   background-image: none;
 }
@@ -964,11 +960,6 @@ img {
 
 .service-panel--consultation .service-panel__media {
   background-image: none;
-}
-
-.service-panel--kaishaneko .service-panel__image {
-  opacity: 0.72;
-  transform: scale(1);
 }
 
 .service-panel--nekomaneki .service-panel__image {
@@ -982,10 +973,6 @@ img {
   opacity: 0.72;
   transform: scale(1);
   object-position: center 42%;
-}
-
-.service-panel--kaishaneko .service-panel__media::after {
-  opacity: 0.28;
 }
 
 .service-panel--nekomaneki .service-panel__media::after {
@@ -1023,11 +1010,6 @@ img {
   transform: scale(1);
 }
 
-.service-panel--kaishaneko:hover .service-panel__media,
-.service-panel--kaishaneko.is-active .service-panel__media {
-  opacity: 1;
-}
-
 .service-panel--nekomaneki:hover .service-panel__media,
 .service-panel--nekomaneki.is-active .service-panel__media {
   opacity: 1;
@@ -1036,11 +1018,6 @@ img {
 
 .service-panel--consultation:hover .service-panel__media,
 .service-panel--consultation.is-active .service-panel__media {
-  opacity: 1;
-}
-
-.service-panel--kaishaneko:hover .service-panel__image,
-.service-panel--kaishaneko.is-active .service-panel__image {
   opacity: 1;
 }
 
