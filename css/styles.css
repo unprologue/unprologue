@@ -1571,6 +1571,23 @@ img {
   max-width: 360px;
 }
 
+.article-post__figure--small {
+  max-width: 220px;
+}
+
+.article-post__figure--hero {
+  max-width: 420px;
+  margin: 28px auto 0;
+}
+
+.article-post__figures.article-post__figures--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.article-post__figures.article-post__figures--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .article-post__figures {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -2142,6 +2159,10 @@ html.js-animating .fade-in:not(.fade-in--visible) {
 
   .article-post__figures {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .article-post__figures.article-post__figures--3 {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .article-post__cta {
