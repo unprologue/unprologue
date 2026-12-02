@@ -965,7 +965,7 @@ img {
 .service-panel--nekomaneki .service-panel__image {
   opacity: 0.72;
   transform: scale(1);
-  object-position: center 72%;
+  object-position: 51% 40%;
 }
 
 
