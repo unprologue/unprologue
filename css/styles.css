@@ -2107,6 +2107,13 @@ html.js-animating .fade-in:not(.fade-in--visible) {
     min-height: 360px;
   }
 
+  /* Narrow windows with a mouse: hovering reveals the content, so give it room */
+  @media (hover: hover) {
+    .service-panel:hover {
+      min-height: 360px;
+    }
+  }
+
   .service-panel__overlay {
     padding: 20px 20px 72px;
   }
